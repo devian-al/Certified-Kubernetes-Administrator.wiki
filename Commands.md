@@ -16,6 +16,11 @@ k get nodes --show-labels
 ## Taints and Tolerations
 
 #### list taints
+
+#### get pods on a specific node
+```
+k get pods -A -o wide --field-selector spec.nodeName=node01
+```
 ```
 kubectl get nodes -o json | jq '.items[].spec.taints'
 ```
